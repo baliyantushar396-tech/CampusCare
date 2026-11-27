@@ -1,0 +1,419 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+}
+
+header {
+    background: #142d4e;
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 26px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+.hero {
+    text-align: center;
+    padding: 130px 20px;
+    background: linear-gradient(135deg, #142d4e, #2878a8);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+button {
+    background: #ffc857;
+    color: #142d4e;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #ffdb8a;
+} 
+
+.services {
+    padding: 70px 7%;
+    text-align: center;
+    background: #f4f7fb;
+}
+
+.services h2 {
+    font-size: 34px;
+    color: #142d4e;
+    margin-bottom: 12px;
+}
+
+.service-intro {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+}
+
+.service-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    color: #142d4e;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.lost-found {
+    padding: 70px 7%;
+    text-align: center;
+    background: white;
+}
+
+.lost-found h2 {
+    color: #142d4e;
+    margin-bottom: 15px;
+}
+
+.lost-found p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.form-box {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #f4f7fb;
+    border-radius: 15px;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.form-box textarea {
+    min-height: 100px;
+}
+
+.item-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.directory {
+    padding: 70px 7%;
+    text-align: center;
+    background: #f4f7fb;
+}
+
+.directory h2 {
+    font-size: 34px;
+    color: #142d4e;
+    margin-bottom: 12px;
+}
+
+.directory > p {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.directory-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.directory-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.directory-card:hover {
+    transform: translateY(-6px);
+}
+
+.directory-card h3 {
+    color: #142d4e;
+    margin-bottom: 12px;
+}
+
+.directory-card p {
+    color: #666;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.feedback {
+    padding: 70px 7%;
+    text-align: center;
+    background: white;
+}
+
+.feedback h2 {
+    font-size: 34px;
+    color: #142d4e;
+    margin-bottom: 15px;
+}
+
+.feedback > p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+#feedbackList {
+    max-width: 550px;
+    margin: auto;
+}
+
+.feedback-item {
+    background: #f4f7fb;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 15px auto;
+    text-align: left;
+}
+
+.notice-board {
+    padding: 70px 7%;
+    text-align: center;
+    background: #f4f7fb;
+}
+
+.notice-board h2 {
+    font-size: 34px;
+    color: #142d4e;
+    margin-bottom: 15px;
+}
+
+.notice-board > p {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.notice-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.notice-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    border-left: 5px solid #2878a8;
+}
+
+.notice-tag {
+    display: inline-block;
+    background: #dceeff;
+    color: #142d4e;
+    padding: 6px 12px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.notice-card h3 {
+    color: #142d4e;
+    margin-bottom: 12px;
+}
+
+.notice-card p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.notice-card small {
+    color: #2878a8;
+    font-weight: bold;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin-left: 0;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .service-container,
+    .directory-container,
+    .notice-container,
+    .item-list {
+        grid-template-columns: 1fr;
+    }
+
+    .services,
+    .directory,
+    .feedback,
+    .notice-board,
+    .lost-found {
+        padding: 45px 5%;
+    }
+
+    .services h2,
+    .directory h2,
+    .feedback h2,
+    .notice-board h2 {
+        font-size: 27px;
+    }
+}
+
+/* Contact Section */
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+    background: #f4f7fb;
+}
+
+.contact h2 {
+    font-size: 32px;
+    color: #123c69;
+    margin-bottom: 10px;
+}
+
+.contact-container {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.contact-container input,
+.contact-container textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    box-sizing: border-box;
+}
+
+.contact-container textarea {
+    height: 120px;
+}
+
+.contact-container button {
+    background: #f5b82e;
+    color: #222;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+nav a:hover {
+    color: #ffc857;
+    transition: 0.3s;
+}
+
+.footer {
+    background: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.footer h2 {
+    margin-bottom: 12px;
+}
+
+.footer p {
+    margin: 10px 0;
+    color: #dce6f1;
+}
